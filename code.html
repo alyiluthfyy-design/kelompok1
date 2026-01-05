@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kedai Kopi Nusantara</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #8B4513;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        nav {
+            background-color: #A0522D;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+        section {
+            padding: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .menu {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        .item {
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 10px;
+            width: 200px;
+            text-align: center;
+        }
+        .item img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        footer {
+            background-color: #8B4513;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+        button {
+            background-color: #A0522D;
+            color: white;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        button:hover {
+            background-color: #8B4513;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Selamat Datang di Kedai Kopi Nusantara</h1>
+        <p>Nikmati aroma kopi terbaik dari seluruh Indonesia</p>
+    </header>
+    
+    <nav>
+        <a href="#home">Beranda</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">Tentang Kami</a>
+        <a href="#contact">Kontak</a>
+    </nav>
+    
+    <section id="home">
+        <h2>Beranda</h2>
+        <p>Kedai Kopi Nusantara adalah tempat terbaik untuk menikmati kopi spesial dari berbagai daerah di Indonesia. Kami menyajikan kopi dengan kualitas premium dan suasana yang nyaman.</p>
+        <img src="https://source.unsplash.com/800x400/?coffee" alt="Kopi Nusantara" style="width:100%; border-radius:8px;">
+    </section>
+    
+    <section id="menu">
+        <h2>Menu Kopi Kami</h2>
+        <div class="menu">
+            <div class="item">
+                <img src="https://source.unsplash.com/200x150/?espresso" alt="Espresso">
+                <h3>Espresso</h3>
+                <p>Kopi hitam pekat, Rp 25.000</p>
+                <button onclick="alert('Pesanan Espresso ditambahkan!')">Pesan</button>
+            </div>
+            <div class="item">
+                <img src="https://source.unsplash.com/200x150/?latte" alt="Latte">
+                <h3>Latte</h3>
+                <p>Kopi susu lembut, Rp 30.000</p>
+                <button onclick="alert('Pesanan Latte ditambahkan!')">Pesan</button>
+            </div>
+            <div class="item">
+                <img src="https://source.unsplash.com/200x150/?cappuccino" alt="Cappuccino">
+                <h3>Cappuccino</h3>
+                <p>Kopi dengan busa susu, Rp 35.000</p>
+                <button onclick="alert('Pesanan Cappuccino ditambahkan!')">Pesan</button>
+            </div>
+        </div>
+    </section>
+    
+    <section id="about">
+        <h2>Tentang Kami</h2>
+        <p>Kami didirikan pada tahun 2020 dengan misi membawa cita rasa kopi autentik Indonesia ke dunia. Kopi kami dipilih dari petani lokal dan dipanggang secara tradisional.</p>
+    </section>
+    
+    <section id="contact">
+        <h2>Kontak Kami</h2>
+        <p>Alamat: Jl. Kopi No. 123, Jakarta</p>
+        <p>Telepon: 0812-3456-7890</p>
+        <p>Email: info@kedainusantara.com</p>
+    </section>
+    
+    <footer>
+        <p>&copy; 2023 Kedai Kopi Nusantara. Semua hak dilindungi.</p>
+    </footer>
+    
+    <script>
+        // JavaScript sederhana untuk navigasi halus
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                target.scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+</html>
